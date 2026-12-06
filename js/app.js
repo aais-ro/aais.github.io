@@ -273,6 +273,38 @@
     });
   }
 
+  function setupMenuToggle() {
+    const menuToggle = document.querySelector(".menu-toggle");
+    const mainNav = document.getElementById("main-nav");
+    if (!menuToggle || !mainNav) return;
+
+    function closeMenu() {
+      menuToggle.setAttribute("aria-expanded", "false");
+      mainNav.classList.remove("is-open");
+    }
+
+    menuToggle.addEventListener("click", () => {
+      const isExpanded = menuToggle.getAttribute("aria-expanded") === "true";
+      menuToggle.setAttribute("aria-expanded", String(!isExpanded));
+      mainNav.classList.toggle("is-open", !isExpanded);
+    });
+
+    mainNav.querySelectorAll("a").forEach((link) => {
+      link.addEventListener("click", closeMenu);
+    });
+
+    document.addEventListener("keydown", (event) => {
+      if (event.key === "Escape" && menuToggle.getAttribute("aria-expanded") === "true") {
+        closeMenu();
+        menuToggle.focus();
+      }
+    });
+
+    window.matchMedia("(min-width: 761px)").addEventListener("change", (event) => {
+      if (event.matches) closeMenu();
+    });
+  }
+
   function detectInitialLanguage() {
     const stored = localStorage.getItem(STORAGE_KEY);
     if (stored && translations[stored]) return stored;
@@ -292,6 +324,7 @@
     setupBranding();
     setupContact();
     setupLanguageSwitch();
+    setupMenuToggle();
     currentLang = detectInitialLanguage();
     applyTranslations();
     loadResearch();

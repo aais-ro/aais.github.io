@@ -8,6 +8,7 @@ ro:
     name: "Asociatia pentru Inteligenta Artificiala si Societate"
     tagline: "Promovam o inteligenta artificiala responsabila, in beneficiul societatii"
   nav:
+    menu: "Meniu"
     about: "Despre noi"
     team: "Echipa"
     news: "Noutati"
@@ -65,6 +66,7 @@ en:
     name: "Association for Artificial Intelligence and Society"
     tagline: "Promoting responsible artificial intelligence, for the benefit of society"
   nav:
+    menu: "Menu"
     about: "About"
     team: "Team"
     news: "News"
