@@ -2,5 +2,4 @@
 # Add a new entry here whenever a new news/<file>.yaml post is created,
 # so the frontend knows which files to fetch.
 posts:
-  - 2024-01-15-welcome.yaml
-  - 2024-02-20-workshop.yaml
+  - 2026-12-06-welcome.yaml

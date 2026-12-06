@@ -2,6 +2,6 @@
 # Add a new entry here whenever a new team/<file>.yaml profile is created,
 # so the frontend knows which files to fetch. Order controls display order.
 members:
-  - ana_popescu.yaml
-  - mihai_ionescu.yaml
-  - elena_vasilescu.yaml
+  - anca_boros.yaml
+  - simona_vasile.yaml
+  - tiberiu_boros.yaml

@@ -175,10 +175,17 @@
       "ethical", "safety", "alignment", "responsible", "accountability",
       "privacy", "human-centered", "human-centred", "policy",
     ];
+    const today = new Date();
+    const todayIso = [
+      today.getFullYear(),
+      String(today.getMonth() + 1).padStart(2, "0"),
+      String(today.getDate()).padStart(2, "0"),
+    ].join("-");
     const apiUrl = "https://api.openalex.org/works?api_key=BNskSGT37xQ7doMGQBOIfK&" + new URLSearchParams({
       search: "artificial intelligence society",
       sort: "publication_date:desc",
       "per-page": "100",
+      filter: "to_publication_date:" + todayIso,
       select: "title,abstract_inverted_index,publication_date,doi,id",
       mailto: (siteConfig.contact && siteConfig.contact.email) || "contact@aais.ro",
     });
@@ -206,7 +213,11 @@
         }))
         .filter((paper) => {
           const text = (paper.title + " " + paper.summary).toLowerCase();
-          return paper.title && paper.url && searchTerms.some((term) => text.includes(term));
+          const publishedOnOrBeforeToday = !paper.date || paper.date <= todayIso;
+          return paper.title
+            && paper.url
+            && publishedOnOrBeforeToday
+            && searchTerms.some((term) => text.includes(term));
         })
         .slice(0, 8);
       researchState = researchPapers.length ? "loaded" : "empty";

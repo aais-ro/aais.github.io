@@ -1,0 +1,30 @@
+# Edit this file to update the team member's public profile.
+# "photo" is optional; if omitted, a placeholder avatar is used.
+name: "Tiberiu Boroș"
+photo: ""
+ro:
+  role: "Membru fondator | Research & Innovation"
+  experience: >
+    Cercetător și specialist în inteligență artificială, cu experiență 
+    în mediul academic și în industria tehnologică. Expertiza sa 
+    include machine learning, deep learning, modele lingvistice de mari 
+    dimensiuni (LLM), sisteme multimodale, evaluarea și siguranța 
+    sistemelor AI. Activitatea sa profesională include publicații 
+    științifice peer-reviewed, participarea la conferințe 
+    internaționale, proiecte de cercetare finanțate și contribuții 
+    open-source. În cadrul AAIS, contribuie la definirea direcțiilor 
+    științifice și la dezvoltarea inițiativelor de cercetare și 
+    inovare tehnologică.
+
+en:
+  role: "Founding Member | Research & Innovation"
+  experience: >
+    Artificial Intelligence Researcher and Specialist with experience 
+    in both academia and the tech industry. Their expertise includes 
+    machine learning, deep learning, large language models (LLMs), 
+    multimodal systems, and the evaluation and safety of AI systems. 
+    Their professional track record includes peer-reviewed scientific 
+    publications, participation in international conferences, funded 
+    research projects, and open-source contributions. Within AAIS, 
+    they contribute to defining scientific directions and developing 
+    research and technological innovation initiatives.

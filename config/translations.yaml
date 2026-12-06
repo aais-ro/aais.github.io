@@ -16,15 +16,29 @@ ro:
   about:
     heading: "Despre organizatie"
     body: >
-      Asociatia pentru Inteligenta Artificiala si Societate (AAIS) este o
-      organizatie non-guvernamentala dedicata cercetarii, educatiei si
-      dialogului public despre impactul inteligentei artificiale asupra
-      societatii. Sustinem dezvoltarea responsabila a tehnologiei si
-      construim punti intre cercetatori, factori de decizie si cetateni.
+      Asociația pentru Inteligență Artificială și Societate (AAIS) 
+      este o organizație independentă, nonprofit, de cercetare și 
+      dezvoltare tehnologică, dedicată atât progresului inteligenței 
+      artificiale, cât și înțelegerii impactului acesteia asupra 
+      individului și societății. Abordăm inteligența artificială din 
+      două perspective complementare: dezvoltarea de modele, algoritmi 
+      și tehnologii inovatoare și cercetarea transformărilor umane și 
+      sociale generate de acestea. Activitatea noastră are la bază 
+      independența, integritatea științifică și convingerea că progresul 
+      tehnologic trebuie să contribuie la progresul societății și la 
+      bunăstarea umană.
     mission_title: "Misiunea noastra"
     mission_body: >
-      Ne dorim o societate in care inteligenta artificiala este dezvoltata
-      si folosita etic, transparent si in beneficiul tuturor.
+      AAIS a luat naștere din dorința de a crea un cadru independent 
+      pentru cercetare, inovare și înțelegerea impactului inteligenței 
+      artificiale asupra societății. Credem că dezvoltarea tehnologică 
+      trebuie să fie însoțită de reflecție etică și acces deschis la 
+      cunoaștere, astfel încât progresul inteligenței artificiale 
+      să contribuie și la progresul uman. Contribuim la progresul 
+      inteligenței artificiale si societatii prin cercetare științifică 
+      independentă, dezvoltarea de tehnologii și resurse open-source și 
+      aprofundarea înțelegerii impactului AI asupra individului și 
+      societății.
   team:
     heading: "Echipa noastra"
     intro: "Cunoasteti oamenii din spatele asociatiei."
@@ -57,17 +71,30 @@ en:
     research: "AI research"
     contact: "Contact"
   about:
-    heading: "About the organization"
+    heading: "About the Organization"
     body: >
-      The Association for Artificial Intelligence and Society (AAIS) is a
-      non-governmental organization dedicated to research, education, and
-      public dialogue about the impact of artificial intelligence on
-      society. We support the responsible development of technology and
-      build bridges between researchers, policymakers, and citizens.
-    mission_title: "Our mission"
+      The Association for Artificial Intelligence and Society (AAIS) 
+      is an independent, non-profit research and technological development 
+      organization dedicated both to the advancement of artificial 
+      intelligence and to understanding its impact on individuals and 
+      society. We approach artificial intelligence from two complementary 
+      perspectives: developing innovative models, algorithms, and 
+      technologies, and researching the human and social transformations 
+      they generate. Our work is grounded in independence, scientific 
+      integrity, and the conviction that technological progress must 
+      contribute to societal progress and human well-being.
+    mission_title: "Our Mission"
     mission_body: >
-      We envision a society where artificial intelligence is developed
-      and used ethically, transparently, and for the benefit of everyone.
+      AAIS was born out of the desire to create an independent framework 
+      for research, innovation, and understanding the impact of artificial 
+      intelligence on society. We believe that technological development 
+      must be accompanied by ethical reflection and open access to 
+      knowledge, so that the progress of artificial intelligence also 
+      contributes to human progress. We contribute to the advancement of 
+      artificial intelligence and society through independent scientific 
+      research, the development of open-source technologies and resources, 
+      and deepening our understanding of AI's impact on individuals and 
+      society.
   team:
     heading: "Our team"
     intro: "Meet the people behind the association."
