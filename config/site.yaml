@@ -1,6 +1,8 @@
 # General site configuration (non-translatable values).
 contact:
   email: "aais.romania@gmail.com"
+  pic: "859230948"
+  registration: "N/A"
 social:
   linkedin: ""
   facebook: ""

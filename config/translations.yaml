@@ -58,6 +58,8 @@ ro:
   contact:
     heading: "Contact"
     email_label: "Email"
+    pic_label: "Număr PIC"
+    registration_label: "Înregistrare"
   footer:
     rights: "Toate drepturile rezervate."
 
@@ -115,5 +117,7 @@ en:
   contact:
     heading: "Contact"
     email_label: "Email"
+    pic_label: "PIC number"
+    registration_label: "Registration"
   footer:
     rights: "All rights reserved."
