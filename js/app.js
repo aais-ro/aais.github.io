@@ -259,12 +259,17 @@
   }
 
   function setupContact() {
-    const email = siteConfig.contact && siteConfig.contact.email;
+    const contact = siteConfig.contact || {};
+    const email = contact.email;
     const link = document.getElementById("contact-email");
     if (link && email) {
       link.textContent = email;
       link.href = "mailto:" + email;
     }
+    const pic = document.getElementById("contact-pic");
+    if (pic) pic.textContent = contact.pic || "";
+    const registration = document.getElementById("contact-registration");
+    if (registration) registration.textContent = contact.registration || "";
   }
 
   function setupLanguageSwitch() {
